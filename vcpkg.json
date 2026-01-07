@@ -1,0 +1,12 @@
+{
+  "name": "sudoku-solver",
+  "version": "1.0.0",
+  "description": "CP-SAT based Sudoku solver",
+  "dependencies": [
+    "or-tools",
+    "nlohmann-json",
+    "spdlog",
+    "cpp-httplib",
+    "cli11"
+  ]
+}
